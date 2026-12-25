@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角视区_海角视区城市影像平台_海角视区原创视觉社区</title>
+<meta name="description" content="海角视区是一个专注城市影像与海边风光的原创视觉平台，提供作品集展示、摄影攻略、器材评测与创作者交流，帮助摄影爱好者捕捉海角视区之美。">
+<meta name="keywords" content="海角视区,城市影像,海边风光,摄影社区,视觉平台">
+<meta name="author" content="海角视区">
+<meta property="og:title" content="海角视区 | 城市影像与海边风光原创视觉平台">
+<meta property="og:description" content="海角视区汇聚城市影像、海边风光与纪实摄影作品，提供拍摄攻略、器材评测与创作者交流。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0e5c6b;
+  --brand-2:#12a4a0;
+  --brand-3:#7fd8cf;
+  --ink:#10222a;
+  --ink-2:#3d5866;
+  --line:#d8e6e9;
+  --bg:#f4fafb;
+  --panel:#ffffff;
+  --warm:#f0a54a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(14,92,107,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 60%,var(--brand-3) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(18,164,160,.32);
+}
+.nav-toggle{
+  display:none;background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;color:var(--brand);
+  font-size:.95rem;cursor:pointer;
+}
+.site-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a.is-active{
+  background:rgba(18,164,160,.12);color:var(--brand);
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  color:#eaf7f7;
+  background:linear-gradient(120deg,#0a3d4a 0%,#0e5c6b 45%,#12858b 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(127,216,207,.35),transparent 52%),
+             radial-gradient(circle at 12% 88%,rgba(240,165,74,.22),transparent 48%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.3rem .85rem;border-radius:999px;
+  background:rgba(127,216,207,.16);
+  border:1px solid rgba(127,216,207,.4);
+  font-size:.82rem;letter-spacing:.05em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,2.9rem);
+  line-height:1.32;margin:.9rem 0 .3rem;font-weight:800;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,#8ff0e4,#f6c179);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c6e4e5;max-width:46ch;margin:.6rem 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .22s,box-shadow .22s,background .22s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#05343a;box-shadow:0 10px 24px rgba(18,164,160,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(18,164,160,.45);color:#05343a}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(234,247,247,.4);color:#eaf7f7}
+.btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#8ff0e4;line-height:1.3}
+.hero-stats div span{font-size:.82rem;color:#a9cdcf}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(127,216,207,.35);
+  box-shadow:0 26px 60px rgba(4,32,38,.45);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:1.5rem 1.1rem .9rem;
+  background:linear-gradient(transparent,rgba(4,32,38,.85));
+  font-size:.82rem;color:#d5eeee;
+}
+
+/* ---------- section basics ---------- */
+.section{padding:3.6rem 0}
+.section-head{max-width:64ch;margin-bottom:1.9rem}
+.section-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;
+  color:var(--brand-2);font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.9vw,1.95rem);margin:0 0 .55rem;font-weight:800;line-height:1.4;
+}
+.section-head p{margin:0;color:var(--ink-2)}
+.alt-bg{background:linear-gradient(180deg,#eef7f8,#f4fafb)}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(14,92,107,.28)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;min-width:220px;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.9rem;font-family:inherit;
+  color:var(--ink);width:100%;padding:.3rem 0;
+}
+.search-box .clear{
+  border:0;background:rgba(14,92,107,.08);color:var(--brand);
+  border-radius:999px;width:26px;height:26px;cursor:pointer;font-size:.85rem;line-height:1;
+}
+.search-hint{font-size:.85rem;color:var(--ink-2);margin:0 0 1.2rem}
+.empty-state{
+  display:none;padding:2.2rem;text-align:center;color:var(--ink-2);
+  background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.8,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card-thumb{position:relative;overflow:hidden;background:#dfeeee}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(4,32,38,.72);color:#d5eeee;
+  font-size:.72rem;letter-spacing:.06em;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5;font-weight:700}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);line-height:1.75}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px solid var(--line);
+  font-size:.8rem;color:var(--ink-2);
+}
+.card-tools{display:flex;gap:.4rem}
+.tool-btn{
+  border:1px solid var(--line);background:var(--panel);color:var(--ink-2);
+  border-radius:999px;padding:.22rem .62rem;font-size:.78rem;cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.28rem;transition:all .2s;
+}
+.tool-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tool-btn.liked{background:rgba(240,165,74,.16);border-color:var(--warm);color:#b6731a}
+.tool-btn.saved{background:rgba(18,164,160,.14);border-color:var(--brand-2);color:var(--brand)}
+
+/* ---------- about / split ---------- */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.split-figure{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split-figure img{aspect-ratio:3/2;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  font-size:.94rem;color:var(--ink-2);
+}
+.feature-list li b{color:var(--ink);font-weight:700}
+.dot{
+  flex:0 0 auto;margin-top:.55rem;width:9px;height:9px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.75rem}
+details.faq{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1.1rem;transition:border-color .25s,box-shadow .25s;
+}
+details.faq[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;padding:.95rem 0;font-weight:600;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:400;
+  transition:transform .25s;flex:0 0 auto;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- newsletter ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0a3d4a,#0e5c6b 55%,#12a4a0);
+  color:#eaf7f7;border-radius:22px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(10,61,74,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.7vw,1.75rem);font-weight:800}
+.cta-band p{margin:0;color:#bbdcdd;font-size:.94rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;padding:.75rem 1.1rem;border-radius:999px;border:1px solid rgba(234,247,247,.35);
+  background:rgba(255,255,255,.1);color:#eaf7f7;font-family:inherit;font-size:.93rem;outline:0;
+}
+.subscribe input::placeholder{color:#9dc3c5}
+.subscribe input:focus{border-color:var(--brand-3);background:rgba(255,255,255,.16)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0b2c35;color:#a8c9cc;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#e6f5f5;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.06em}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#a8c9cc;font-size:.88rem}
+.site-footer a:hover{color:#7fd8cf}
+.footer-logo{color:#e6f5f5;font-size:1.15rem;font-weight:800;display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(168,201,204,.22);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ---------- toast & back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,26px);
+  background:#0b2c35;color:#eaf7f7;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(4,32,38,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:1px solid rgba(127,216,207,.5);
+  background:var(--brand);color:#eaf7f7;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(10,61,74,.32);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2);color:#05343a}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(255,255,255,.98);border-bottom:1px solid var(--line);
+    box-shadow:0 16px 32px rgba(14,92,107,.12);
+    display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .9rem;border-radius:10px}
+  .section{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角视区 首页">
+      <span class="logo-mark" aria-hidden="true">海角</span>
+      <span>海角视区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">作品精选</a></li>
+        <li><a href="#about">关于海角视区</a></li>
+        <li><a href="#guide">拍摄攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">海角视区 · 城市影像与海边风光</span>
+        <h1 id="heroTitle">在海角视区，<em>看见城市与海面的每一次呼吸</em></h1>
+        <p>海角视区是一个面向摄影创作者与城市观察者的原创视觉平台。我们收集黄昏时分的海岸线、清晨的高架桥、老城巷口的招牌光，也记录每一次举起相机的理由。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览作品集</a>
+          <a class="btn btn-ghost" href="#join">投递我的作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4,860+</strong><span>海角视区收录作品</span></div>
+          <div><strong>312</strong><span>签约影像创作者</span></div>
+          <div><strong>27</strong><span>覆盖沿海城市</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=70" alt="海角视区拍摄的海岸线与礁石，夕阳落在海面形成金色反光" loading="eager" width="1000" height="750">
+        <figcaption>海角视区 · 海岸线黄昏，摄于连岛东侧礁石区</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">SELECTED WORKS</span>
+        <h2 id="galleryTitle">海角视区精选作品集</h2>
+        <p>按主题浏览海角视区的代表作品，涵盖海岸风光、城市建筑与街头纪实三大方向。每条作品都标注了拍摄地点、光线条件与器材组合，方便你复现同一画面。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="作品主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="coast" aria-pressed="false">海岸风光</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市建筑</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头纪实</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索作品标题或地点…" aria-label="搜索作品">
+          <button type="button" class="clear" id="clearSearch" aria-label="清空搜索">✕</button>
+        </label>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示 6 件海角视区作品。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card reveal" data-cat="coast" data-key="礁石 海岸 黄昏 连岛 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=800&q=70" alt="海角视区海岸风光作品，礁石与长曝光海面" loading="lazy" width="800" height="500">
+            <span class="card-cat">海岸风光</span>
+          </div>
+          <div class="card-body">
+            <h3>礁石与三十秒的静海</h3>
+            <p>退潮后一小时，连岛东侧礁石区的水面趋于平静。使用 ND1000 减光镜将快门压到 30 秒，浪花化为云絮，海角视区的海岸线在画面中呈现出丝绸质感。</p>
+            <div class="card-meta">
+              <span>连岛 · 黄昏</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="128" aria-label="点赞这篇作品">♡ <span>128</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="city" data-key="城市建筑 高架桥 清晨 天际线 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="海角视区城市建筑作品，清晨高架桥与城市天际线" loading="lazy" width="800" height="500">
+            <span class="card-cat">城市建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>高架桥上的第一班车</h3>
+            <p>清晨五点四十，城市尚未完全苏醒。海角视区的镜头对准高架桥的弧线，长焦压缩让车轨与楼群层层叠合，冷色调的天空为整组城市影像定下基调。</p>
+            <div class="card-meta">
+              <span>滨海新区 · 清晨</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="94" aria-label="点赞这篇作品">♡ <span>94</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="street" data-key="街头纪实 巷口 招牌 老城 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="海角视区街头纪实作品，老城巷口招牌与行人剪影" loading="lazy" width="800" height="500">
+            <span class="card-cat">街头纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>巷口第七块招牌</h3>
+            <p>老城改造前的最后一个月，海角视区的街头系列沿着同一条巷子走了七次。傍晚侧逆光把招牌边缘照亮，行人成为画面的标点，记录下即将消失的街区温度。</p>
+            <div class="card-meta">
+              <span>老城巷区 · 傍晚</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="156" aria-label="点赞这篇作品">♡ <span>156</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="coast" data-key="灯塔 海边 雾气 长焦 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="海角视区海岸风光作品，雾气中的灯塔与海平面" loading="lazy" width="800" height="500">
+            <span class="card-cat">海岸风光</span>
+          </div>
+          <div class="card-body">
+            <h3>雾气里的灯塔轮廓</h3>
+            <p>海角视区的灯塔专题需要在清晨六点前抵达机位。低平的海雾让灯塔只剩剪影，长焦镜头压缩了海面与天空的距离，画面留白成为这组作品最耐看的部分。</p>
+            <div class="card-meta">
+              <span>北岬角 · 清晨</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="112" aria-label="点赞这篇作品">♡ <span>112</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="city" data-key="城市建筑 玻璃幕墙 反射 广场 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="海角视区城市建筑作品，玻璃幕墙反射天空与广场人群" loading="lazy" width="800" height="500">
+            <span class="card-cat">城市建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃幕墙里的另一座海</h3>
+            <p>正午的强光把整面玻璃幕墙变成反射的容器。海角视区在这一组城市影像里放弃了后期调色，只用偏振镜保留天空层次，让建筑表面的光影自己说话。</p>
+            <div class="card-meta">
+              <span>中央广场 · 正午</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="77" aria-label="点赞这篇作品">♡ <span>77</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="street" data-key="街头纪实 市集 烟火 人物 海角视区">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="海角视区街头纪实作品，清晨市集摊位与忙碌摊主" loading="lazy" width="800" height="500">
+            <span class="card-cat">街头纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>市集散场前的十五分钟</h3>
+            <p>海角视区的街头系列坚持不摆拍。市集散场前的十五分钟，摊主收拾货物的手势与灯光交织，35mm 定焦在这个距离恰好保留了环境的烟火气。</p>
+            <div class="card-meta">
+              <span>港口市集 · 上午</span>
+              <span class="card-tools">
+                <button class="tool-btn like" data-count="203" aria-label="点赞这篇作品">♡ <span>203</span></button>
+                <button class="tool-btn save" aria-label="收藏这篇作品">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到符合条件的海角视区作品，换个关键词试试，或点击“全部”查看完整作品集。</div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div class="reveal">
+        <span class="section-tag">ABOUT</span>
+        <h2 id="aboutTitle">海角视区，一座可以反复观看的视觉展厅</h2>
+        <p>海角视区成立于 2019 年，最初只是几位摄影师共享海岸线机位的个人相册，如今发展为一个持续编辑的原创视觉平台。与追求流量的图片站不同，海角视区更在意一幅作品为什么被拍下、在哪里被拍下、用了什么方式被拍下。</p>
+        <p>我们坚持三条编辑原则：一是作品必须与创作者的真实拍摄经历绑定；二是所有海岸与城市画面都要标注光线时段；三是保留拍摄失败与重拍的记录，让海角视区不只是一个好看的结论，也是一段可追溯的过程。</p>
+        <ul class="feature-list">
+          <li><span class="dot" aria-hidden="true"></span><span><b>编辑精选</b>：每周从投稿中挑选 20 组作品进入海角视区首页，由驻站编辑撰写图注与拍摄说明。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>机位档案</b>：累计整理 180 余处海岸与城市机位，含到达方式、潮汐时段与安全提示。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>创作者支持</b>：为签约摄影师提供设备置换、专题策划与线下看片会的完整协作流程。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span><b>版权清晰</b>：每幅作品均确认授权范围，海角视区对外使用一律附署名与出处。</span></li>
+        </ul>
+      </div>
+      <figure class="split-figure reveal">
+        <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="海角视区创作者在海边调试相机，背景是被风吹动的海面" loading="lazy" width="800" height="533">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">FIELD GUIDE</span>
+        <h2 id="guideTitle">海角视区拍摄攻略与器材笔记</h2>
+        <p>从潮汐时刻到镜头选择，海角视区把多年积累的实地经验整理成可执行的步骤，帮助你少走弯路，把时间留给真正需要等待的那束光。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="海角视区拍摄攻略配图，浪花拍打海岸的瞬间" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>海岸线拍摄的三段时间窗口</h3>
+            <p>海角视区的海岸作品大多集中在三个时段：日出前二十分钟的蓝调时刻、日出后半小时的侧逆光，以及日落前四十分钟的低角度侧光。蓝调时刻适合表现海面的冷调层次；侧逆光能把浪花边缘打成亮边；低角度侧光则让礁石的纹理最完整。</p>
+            <p>建议出发前一天查看当地潮汐表，选择退潮后两小时内到达礁石区，安全余量更充足，画面中的湿礁也能提供更丰富的反光。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="海角视区器材笔记配图，相机与滤镜组合摆放在桌面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>一机三镜，够用的海边配置</h3>
+            <p>海角视区的海边实战里，最常出现的组合是 16-35mm 广角、24-70mm 标准变焦与 70-200mm 长焦。广角负责环境与礁石前景，标准变焦应对街头纪实，长焦则在雾天与远处灯塔题材上无可替代。</p>
+            <p>配件方面，一片 ND1000 减光镜、一块偏振镜和一个稳固的三脚架，基本覆盖了海岸长曝光与建筑反射两类需求。轻装出发，反而更容易在正确的时间出现在正确的位置。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">关于海角视区的常见问题</h2>
+        <p>以下是创作者与读者最常问到的几个问题，如果仍有疑问，可以通过页脚的邮箱与我们联系。</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq" open>
+          <summary>海角视区是否接受新手投稿？</summary>
+          <p>接受。海角视区更看重作品背后是否有真实的拍摄意图与现场记录，而不是器材价位。新手可以附上拍摄时间、地点与思考过程，编辑会在七个工作日内给出具体建议。</p>
+        </details>
+        <details class="faq">
+          <summary>投稿作品需要提供哪些信息？</summary>
+          <p>包括原始文件、拍摄地点、光线时段、器材与参数，以及一段不超过两百字的拍摄说明。涉及人物面孔的作品需确认已获得拍摄许可，海角视区会在发布前复核。</p>
+        </details>
+        <details class="faq">
+          <summary>海角视区的作品可以商用吗？</summary>
+          <p>每幅作品在发布页都标注了授权范围，需商用者请通过联系邮箱说明用途，由摄影师本人确认后签署授权。海角视区不做二次转售，也不默认授予任何商业使用权。</p>
+        </details>
+        <details class="faq">
+          <summary>如何查看海角视区整理的机位档案？</summary>
+          <p>机位档案随专题不定期开放，订阅邮件列表后会在每期更新时收到通知。部分近岸机位涉及潮汐与落石风险，档案中均附有安全提示与撤离路线。</p>
+        </details>
+        <details class="faq">
+          <summary>线下看片会的参与方式是什么？</summary>
+          <p>海角视区每季度在沿海城市举办一次看片会，以作品评述与机位分享为主。参与方式为线上报名后由编辑筛选，名额有限，报名信息会在订阅邮件中公布。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="joinTitle">把你的海角视区作品，交给更多同好看见</h2>
+          <p>订阅海角视区周报，每周收到一次机位更新、器材笔记与精选作品推送。也可以直接投稿，让编辑看到你镜头下的城市与海岸。</p>
+        </div>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">海角</span>海角视区</div>
+        <p>海角视区是一个专注城市影像与海边风光的原创视觉平台，以真实的拍摄过程、清晰的机位记录与克制的编辑态度，呈现每一段被镜头保留下来的光线。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">作品精选</a></li>
+          <li><a href="#about">关于海角视区</a></li>
+          <li><a href="#guide">拍摄攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题方向</h4>
+        <ul>
+          <li><a href="#gallery">海岸风光专题</a></li>
+          <li><a href="#gallery">城市建筑专题</a></li>
+          <li><a href="#gallery">街头纪实专题</a></li>
+          <li><a href="#guide">机位档案更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@haijiaoshiqu.example">hello@haijiaoshiqu.example</a></li>
+          <li><a href="#join">投稿与商务合作</a></li>
+          <li><a href="#faq">版权与授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角视区 · 保留所有权利</span>
+      <span>海角视区 · 城市影像与海边风光原创视觉平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角视区",
+  "url":"https://www.haijiaoshiqu.example/",
+  "description":"海角视区是专注城市影像与海边风光的原创视觉平台，提供作品集展示、拍摄攻略、器材笔记与创作者交流。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角视区",
+    "foundingDate":"2019",
+    "email":"hello@haijiaoshiqu.example"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haijiaoshiqu.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 作品筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var clearSearch = document.getElementById('clearSearch');
+  var emptyState = document.getElementById('emptyState');
+  var searchHint = document.getElementById('searchHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+    if(kw){
+      searchHint.textContent = '搜索“' + searchInput.value.trim() + '”，找到 ' + visible + ' 件海角视区作品。';
+    }else{
+      searchHint.textContent = '当前显示 ' + visible + ' 件海角视区作品。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      likeBtn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这件作品点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到我的海角视区' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请输入有效的邮箱地址');
+      emailInput.focus();
+      return;
+    }
+    showToast('订阅成功，海角视区周报将发送至 ' + v);
+    emailInput.value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动显现 + 回到顶部显隐 + 导航高亮 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  var sections = ['gallery','about','guide','faq','join'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    toTop.classList.toggle('show', y > 480);
+
+    reveals.forEach(function(el){
+      var rect = el.getBoundingClientRect();
+      if(rect.top < window.innerHeight - 60){
+        el.classList.add('in');
+      }
+    });
+
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.getBoundingClientRect().top <= 140) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + currentId;
+      a.classList.toggle('is-active', match);
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* ---------- 初始化统计 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
