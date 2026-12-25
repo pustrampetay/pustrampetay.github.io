@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>随意侵犯npc无法反抗的世界小说_互动幻想长篇小说_沉浸式开放世界阅读</title>
+<meta name="description" content="随意侵犯npc无法反抗的世界小说是一个面向读者的互动幻想小说专题站，提供沉浸式开放世界长篇小说、章节速读、世界观设定库、角色档案与读者共鸣区。">
+<meta name="keywords" content="随意侵犯npc无法反抗的世界小说,互动幻想小说,开放世界小说,沉浸式阅读">
+<meta name="author" content="墨隙书房">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="随意侵犯npc无法反抗的世界小说_互动幻想长篇小说_沉浸式开放世界阅读">
+<meta property="og:description" content="沉浸式互动幻想小说专题，收录开放式世界长篇、设定库、角色档案与读者共鸣区。">
+<meta property="og:type" content="website">
+<meta property="theme-color" content="#2b3a67">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#2b3a67;
+    --brand-soft:#4c5fa8;
+    --accent:#c9843b;
+    --accent-soft:#e7b077;
+    --ink:#1c2233;
+    --ink-soft:#4a5470;
+    --paper:#f6f7fb;
+    --card:#ffffff;
+    --line:#dfe3ef;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(28,34,51,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;font-size:16px}
+  body{
+    margin:0;
+    font-family:"Noto Serif SC","Songti SC","STSong",Georgia,"Microsoft YaHei",serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent)}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+  ::selection{background:var(--brand-soft);color:#fff}
+  .wrap{width:92%;max-width:1180px;margin:0 auto}
+  h1,h2,h3,h4{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.7rem,4.4vw,2.9rem)}
+  h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand)}
+  h3{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--ink)}
+  p{margin:0 0 1em}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--accent);font-family:"Noto Sans SC",sans-serif;margin-bottom:.8em;
+  }
+  /* 顶部进度条 */
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:60;transition:width .1s linear}
+  /* 头部 */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+  .logo{font-family:"Noto Sans SC",sans-serif;font-weight:800;letter-spacing:.02em;color:var(--brand);font-size:1.05rem;line-height:1.3}
+  .logo span{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.42rem .7rem;font-size:.95rem;color:var(--brand);cursor:pointer;font-family:inherit;
+  }
+  nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap}
+  nav a{font-family:"Noto Sans SC",sans-serif;font-size:.92rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;color:#f2f4fb;
+    background:
+      linear-gradient(115deg,rgba(20,26,44,.92) 0%,rgba(43,58,103,.86) 55%,rgba(28,34,51,.9) 100%),
+      url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+    padding:clamp(3rem,9vw,6.5rem) 0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+  .hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dfe3f2;max-width:56ch}
+  .hero .eyebrow{color:var(--accent-soft)}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 48px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.18)}
+  .hero-figure figcaption{font-size:.78rem;color:#c8d0ea;padding:.6rem .9rem;background:rgba(15,19,34,.72);font-family:"Noto Sans SC",sans-serif}
+  .cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+  .btn{
+    display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:.94rem;font-weight:600;
+    padding:.75rem 1.5rem;border-radius:999px;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#1b1409}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--accent-soft);color:#1b1409;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.28)}
+  .btn-ghost{background:transparent;color:#f2f4fb;border-color:rgba(255,255,255,.5)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+  .hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-stats div{font-family:"Noto Sans SC",sans-serif}
+  .hero-stats strong{display:block;font-size:1.5rem;color:var(--accent-soft)}
+  .hero-stats span{font-size:.8rem;color:#c3cbe6}
+  /* 通用 section */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+  .section-head{max-width:62ch;margin-bottom:2rem}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:0 2px 8px rgba(28,34,51,.04);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+  .card h3{margin-bottom:.5em}
+  .card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.6em}
+  .tag{
+    display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:.72rem;
+    padding:.18rem .62rem;border-radius:999px;background:#eef1fa;color:var(--brand);
+    border:1px solid var(--line);margin:.15rem .25rem .15rem 0;
+  }
+  .tag.accent{background:#fdf3e8;color:#8a5418;border-color:#f0dcc3}
+  /* 设定库 */
+  .alt-bg{background:linear-gradient(180deg,#eef1fa 0%,var(--paper) 100%)}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+  .chip{
+    font-family:"Noto Sans SC",sans-serif;font-size:.85rem;padding:.42rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-soft);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+  .search-box{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+  .search-box input{
+    flex:1 1 240px;font-family:"Noto Sans SC",sans-serif;font-size:.92rem;padding:.62rem .95rem;
+    border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);
+  }
+  .search-box input::placeholder{color:#8b93ad}
+  .search-hint{font-size:.82rem;color:var(--ink-soft);font-family:"Noto Sans SC",sans-serif;min-height:1.3em}
+  .npc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+  .npc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+  .npc-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .npc-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .npc-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+  .npc-body h3{font-size:1.05rem;margin-bottom:.35em}
+  .npc-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .npc-meta{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;font-family:"Noto Sans SC",sans-serif;font-size:.8rem;color:#7a8298}
+  .like-btn{
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;
+    font-family:"Noto Sans SC",sans-serif;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+    transition:all .18s ease;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.liked{background:#fdf3e8;border-color:var(--accent);color:#8a5418;font-weight:600}
+  .empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);font-family:"Noto Sans SC",sans-serif;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+  /* 章节 */
+  .chapter-list{display:grid;gap:1rem}
+  .chapter{
+    display:flex;gap:1rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.2rem 1.4rem;transition:border-color .18s ease,box-shadow .18s ease;
+  }
+  .chapter:hover{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+  .chapter .num{
+    flex:0 0 auto;width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;
+    background:var(--brand);color:#fff;font-family:"Noto Sans SC",sans-serif;font-weight:700;font-size:.95rem;
+  }
+  .chapter-main{flex:1 1 auto}
+  .chapter-main h3{font-size:1.08rem;margin-bottom:.25em}
+  .chapter-main p{color:var(--ink-soft);font-size:.93rem;margin:0}
+  .chapter-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+  .mini-btn{
+    font-family:"Noto Sans SC",sans-serif;font-size:.78rem;padding:.32rem .78rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);cursor:pointer;transition:all .18s ease;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+  .mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  /* 评论 */
+  .comment{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem;margin-bottom:.9rem;
+  }
+  .comment header{display:flex;justify-content:space-between;gap:.8rem;font-family:"Noto Sans SC",sans-serif;font-size:.82rem;color:#7a8298;margin-bottom:.4rem}
+  .comment .who{color:var(--brand);font-weight:600}
+  .comment p{font-size:.94rem;color:var(--ink);margin:0}
+  .comment-more{margin-top:.7rem;font-size:.88rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;display:none}
+  .comment.open .comment-more{display:block}
+  .linkbtn{background:none;border:none;padding:0;color:var(--accent);font-family:"Noto Sans SC",sans-serif;font-size:.82rem;cursor:pointer;text-decoration:underline}
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;margin-bottom:.8rem}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.3rem;cursor:pointer;
+    font-family:"Noto Sans SC",sans-serif;font-size:.98rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand)}
+  .faq-q .mark{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s ease}
+  .faq-item.open .faq-q .mark{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.3rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+  .faq-item.open .faq-a{display:block}
+  /* 订阅 */
+  .subscribe{background:linear-gradient(120deg,var(--brand),#3a4a80);color:#eef1fa;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);box-shadow:var(--shadow)}
+  .subscribe h2{color:#fff}
+  .sub-form{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}
+  .sub-form input{
+    flex:1 1 220px;padding:.72rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.1);color:#fff;font-family:"Noto Sans SC",sans-serif;font-size:.92rem;
+  }
+  .sub-form input::placeholder{color:#c9d1ec}
+  .sub-msg{font-family:"Noto Sans SC",sans-serif;font-size:.85rem;color:var(--accent-soft);margin-top:.7rem;min-height:1.2em}
+  /* 页脚 */
+  footer.site{background:#1c2233;color:#b9c2dc;padding:2.8rem 0 1.4rem;font-family:"Noto Sans SC",sans-serif}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+  footer.site a{color:#b9c2dc;font-size:.88rem}
+  footer.site a:hover,footer.site a:focus-visible{color:var(--accent-soft)}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  footer.site p{font-size:.88rem;color:#93a0c2}
+  .copy{margin-top:2rem;border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;font-size:.8rem;color:#7f8aab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+  /* 回到顶部与 Toast */
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(28,34,51,.3);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:55;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--accent);color:#1b1409;transform:translateY(-3px)}
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+    background:#1c2233;color:#fff;font-family:"Noto Sans SC",sans-serif;font-size:.87rem;
+    padding:.7rem 1.3rem;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.3);
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    html{font-size:15.5px}
+    .nav-toggle{display:block}
+    nav{width:100%}
+    nav ul{
+      display:none;flex-direction:column;gap:.2rem;background:#fff;border:1px solid var(--line);
+      border-radius:14px;padding:.6rem .8rem;margin-top:.7rem;
+    }
+    nav ul.open{display:flex}
+    nav a{display:block;padding:.5rem .2rem}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .chapter{flex-direction:column;gap:.8rem}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.moxishufang.example/#website",
+      "name":"随意侵犯npc无法反抗的世界小说",
+      "url":"https://www.moxishufang.example/",
+      "description":"互动幻想小说专题，收录开放世界长篇小说、世界观设定库与角色档案。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.moxishufang.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.moxishufang.example/#org",
+      "name":"墨隙书房",
+      "url":"https://www.moxishufang.example/",
+      "description":"专注互动幻想小说与开放世界叙事的原创文学品牌。"
+    },
+    {
+      "@type":"Book",
+      "name":"随意侵犯npc无法反抗的世界小说",
+      "bookFormat":"https://schema.org/EBook",
+      "inLanguage":"zh-CN",
+      "numberOfPages":1280,
+      "author":{"@type":"Person","name":"栖迟"},
+      "publisher":{"@id":"https://www.moxishufang.example/#org"},
+      "datePublished":"2026-12-03",
+      "genre":"互动幻想小说"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo">随意侵犯npc无法反抗的世界小说<span>墨隙书房 · 互动幻想阅读</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#npc">角色档案</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#voices">读者共鸣</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅连载</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">互动幻想小说 · 开放世界叙事</p>
+        <h1>随意侵犯npc无法反抗的世界小说</h1>
+        <p class="lead">在这部互动幻想长篇中，玩家角色可以自由改写开放世界里的每一条支线，而世界中的NPC保留着记忆、习惯与沉默的倔强。故事不依赖数值堆砌，而是把选择、代价与善意摊在读者面前，让每一次交互都留下痕迹。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#chapters">开始阅读第一章</a>
+          <a class="btn btn-ghost" href="#world">查看世界设定</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>独立叙事篇章</span></div>
+          <div><strong>32</strong><span>可交互角色档案</span></div>
+          <div><strong>12万</strong><span>已连载正文字数</span></div>
+          <div><strong>2026/12/03</strong><span>最近更新日期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="夜色中的开放世界城镇远景，用于「随意侵犯npc无法反抗的世界小说」氛围展示">
+        <figcaption>开放世界的第一帧：雾港在傍晚亮起灯火，每一个窗前都站着一个有自己的名字的NPC。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">世界观设定</p>
+        <h2>为什么这座世界允许改写，却拒绝被随意抹去</h2>
+        <p>《随意侵犯npc无法反抗的世界小说》把叙事核心放在「权限」与「人格」之间的张力上。世界的规则允许玩家角色介入任何一段日常，但NPC并非空壳，他们会收拾被翻乱的桌面，会记住被忽略的问句，也会在数十章后以一句随口的提醒回应旧日的选择。读者因此能在轻松的探索节奏里，读到一个关于尊重与自省的开放世界故事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag accent">规则层</span>
+          <h3>可编辑的世界</h3>
+          <p>场景物件、路线与支线任务都处于可调整状态。玩家角色可以随时推开一扇门，也可以把整条街的营业时间挪进深夜。世界不会阻止选择，但会如实记录每一次改动带来的连锁后果。</p>
+        </article>
+        <article class="card">
+          <span class="tag accent">记忆层</span>
+          <h3>NPC的长期记忆</h3>
+          <p>角色档案中的每个NPC都带有一条独立记忆链。早先被顺手帮过忙的卫兵，可能在第六章的雨夜替你留一盏灯；而反复被无视的摊贩，会把摊位挪到你看不见的巷口。</p>
+        </article>
+        <article class="card">
+          <span class="tag accent">代价层</span>
+          <h3>轻量但真实的代价</h3>
+          <p>这部互动幻想小说不靠重惩罚推动剧情。代价更多表现为氛围变化：集市冷清一些，旅店的对白短一些，原本会主动打招呼的人只留下一个点头。细小的冷意累积起来，足以让读者重新思考自由与分寸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色档案 -->
+  <section class="alt-bg" id="npc">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">角色档案</p>
+        <h2>可交互NPC一览：他们都有自己的日常</h2>
+        <p>档案库收录了故事中反复出现的角色，每一张卡片都标明其所在区域、性格倾向与关键支线。使用下方筛选与搜索，可以快速定位你想深入了解的NPC，并为他们点赞以示共鸣。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="npcSearch" placeholder="搜索NPC姓名、区域或关键词，例如：码头 / 钟表 / 旧书店" aria-label="搜索NPC角色档案">
+        <button class="btn btn-primary" type="button" id="searchBtn">筛选</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="filter-bar" role="group" aria-label="按区域筛选NPC">
+        <button class="chip active" data-filter="全部">全部</button>
+        <button class="chip" data-filter="雾港码头">雾港码头</button>
+        <button class="chip" data-filter="旧书店">旧书店</button>
+        <button class="chip" data-filter="钟表巷">钟表巷</button>
+        <button class="chip" data-filter="北境车站">北境车站</button>
+      </div>
+
+      <div class="npc-grid" id="npcGrid">
+        <article class="npc-card" data-area="雾港码头" data-keys="雾港码头 灯塔 守夜人 老周">
+          <img src="https://images.unsplash.com/photo-1470137237906-d8a4f71e1966?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="雾港码头夜色中的灯塔与守夜人剪影，对应可交互NPC老周的角色档案">
+          <div class="npc-body">
+            <h3>老周 · 灯塔守夜人</h3>
+            <p>在码头顶端守了三十七年灯。他话极少，却会在你第三次夜里登塔时，把一盏备用灯放在门边。支线「未被点亮的窗」由此展开。</p>
+            <div class="npc-meta">
+              <span class="tag">雾港码头</span>
+              <button class="like-btn" data-likes="126" type="button" aria-pressed="false">共鸣 126</button>
+            </div>
+          </div>
+        </article>
+        <article class="npc-card" data-area="旧书店" data-keys="旧书店 掌柜 阿棠 书页">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="旧书店内堆叠的书架与暖色台灯，对应NPC掌柜阿棠的档案插图">
+          <div class="npc-body">
+            <h3>阿棠 · 旧书店掌柜</h3>
+            <p>她记得每本书被放错的位置，也记得每个只来过一次的读者。若你在店里停留超过十分钟，她会递来一张写着旧日书单的便签。</p>
+            <div class="npc-meta">
+              <span class="tag">旧书店</span>
+              <button class="like-btn" data-likes="98" type="button" aria-pressed="false">共鸣 98</button>
+            </div>
+          </div>
+        </article>
+        <article class="npc-card" data-area="钟表巷" data-keys="钟表巷 修表匠 沈伯 齿轮">
+          <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="钟表巷中整齐排列的机械表芯与工作台，对应NPC修表匠沈伯的角色档案">
+          <div class="npc-body">
+            <h3>沈伯 · 修表匠</h3>
+            <p>他能听出任何一只表走得心不在焉。故事里他反复提到「时间不是被推动的，是被等出来的」，是理解本作节奏的关键人物。</p>
+            <div class="npc-meta">
+              <span class="tag">钟表巷</span>
+              <button class="like-btn" data-likes="154" type="button" aria-pressed="false">共鸣 154</button>
+            </div>
+          </div>
+        </article>
+        <article class="npc-card" data-area="北境车站" data-keys="北境车站 站务员 小陈 末班车">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="北境车站站台上的末班列车与站务员身影，对应NPC小陈的档案图片">
+          <div class="npc-body">
+            <h3>小陈 · 站务员</h3>
+            <p>负责末班车的检票与广播。他总是在关门前两分钟望向通道尽头，那是他给自己的一个固定仪式。支线「两分钟」会在第四章揭晓缘由。</p>
+            <div class="npc-meta">
+              <span class="tag">北境车站</span>
+              <button class="like-btn" data-likes="87" type="button" aria-pressed="false">共鸣 87</button>
+            </div>
+          </div>
+        </article>
+        <article class="npc-card" data-area="雾港码头" data-keys="雾港码头 渔市 阿玲 清晨">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="清晨雾港渔市摊位与整理渔获的摊主，对应NPC阿玲的角色档案">
+          <div class="npc-body">
+            <h3>阿玲 · 渔市摊主</h3>
+            <p>她每天四点半出摊，摊位上的鱼按大小排得极整齐。若你在雨天替她收拾过一次棚布，往后她会多留一份热汤。</p>
+            <div class="npc-meta">
+              <span class="tag">雾港码头</span>
+              <button class="like-btn" data-likes="112" type="button" aria-pressed="false">共鸣 112</button>
+            </div>
+          </div>
+        </article>
+        <article class="npc-card" data-area="钟表巷" data-keys="钟表巷 邮差 陆宁 信件">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="巷口自行车与信箱堆叠的信件，对应NPC邮差陆宁的角色档案">
+          <div class="npc-body">
+            <h3>陆宁 · 巷内邮差</h3>
+            <p>送信路线固定，却总绕路去看一眼钟表巷尽头那扇从不打开的门。他的包里躺着一封没有收件人的信，属于这部开放世界小说的重要伏笔。</p>
+            <div class="npc-meta">
+              <span class="tag">钟表巷</span>
+              <button class="like-btn" data-likes="76" type="button" aria-pressed="false">共鸣 76</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的角色档案，换个关键词或区域试试。</p>
+    </div>
+  </section>
+
+  <!-- 章节速览 -->
+  <section id="chapters">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">章节速览</p>
+        <h2>六篇叙事章节，一条会回望你的主线</h2>
+        <p>章节以短篇结构推进，每一章都能独立阅读，也保留着与前文的细线牵连。收藏你打算重读的章节，再次进入时可以从上次停下的位置继续。</p>
+      </div>
+      <div class="chapter-list">
+        <article class="chapter">
+          <div class="num">01</div>
+          <div class="chapter-main">
+            <h3>第一章 · 雾港醒在第七次潮汐</h3>
+            <p>开篇的码头带着一点海盐味。玩家角色第一次获得编辑世界的权限，却选择先替一位老人把散落的缆绳卷好。这一章确立了本作的基调：互动可以很轻，被记住却很久。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch1" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="231" type="button">点赞 231</button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter">
+          <div class="num">02</div>
+          <div class="chapter-main">
+            <h3>第二章 · 旧书店的第三个抽屉</h3>
+            <p>阿棠的店里有一只永远锁着的抽屉。本章通过三条可选对话路径，让读者读懂她为何对「翻乱的顺序」格外敏感，也把互动幻想小说里最动人的部分写得克制而具体。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch2" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="184" type="button">点赞 184</button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter">
+          <div class="num">03</div>
+          <div class="chapter-main">
+            <h3>第三章 · 钟表巷的两分钟误差</h3>
+            <p>沈伯把一只走快两分钟的表交给你，说「误差也是一种记录」。本章的开放式结局让读者自行判断，是否要把时间拨回标准——这个选择会在第五章被提起。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch3" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="267" type="button">点赞 267</button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter">
+          <div class="num">04</div>
+          <div class="chapter-main">
+            <h3>第四章 · 末班车与小陈的仪式</h3>
+            <p>雨夜里的北境车站，站台灯忽明忽暗。小陈照例望向通道尽头，这一次，通道尽头真的站了一个人。本章是整部小说的情绪转折点，也是读者讨论度最高的一章。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch4" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="312" type="button">点赞 312</button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter">
+          <div class="num">05</div>
+          <div class="chapter-main">
+            <h3>第五章 · 被清空的集市与重新摆好的摊位</h3>
+            <p>世界第一次以沉默回应过度干预。整条渔市冷了一整天，直到第二天清晨，阿玲仍旧四点半出摊，把鱼一条一条摆放整齐。这一章让「随意」与「分寸」的对照落到了实处。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch5" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="198" type="button">点赞 198</button>
+            </div>
+          </div>
+        </article>
+        <article class="chapter">
+          <div class="num">06</div>
+          <div class="chapter-main">
+            <h3>第六章 · 没有收件人的那封信</h3>
+            <p>陆宁终于把信交了出去。收件人的名字写在背面，是这个世界里某个你早已随手改动过的小角色。故事在此收束，也为下一卷留下一条通往南方海岸的线索。</p>
+            <div class="chapter-actions">
+              <button class="mini-btn fav-btn" data-key="ch6" aria-pressed="false">收藏本章</button>
+              <button class="mini-btn like-mini" data-base="245" type="button">点赞 245</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者共鸣 -->
+  <section class="alt-bg" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">读者共鸣</p>
+        <h2>读者怎么说这部开放世界小说</h2>
+        <p>评论来自连载页的读者留言，围绕世界观、章节节奏与角色塑造展开。点击「展开全文」可查看完整段落，也可以复制本页链接分享给同好。</p>
+      </div>
+      <div class="grid-2">
+        <article class="comment">
+          <header><span class="who">岸上的灯</span><span>2026年12月1日</span></header>
+          <p>第一次见到把「权限」写得这么克制的互动幻想小说。主角明明什么都能改，却总先问一句要不要帮忙。</p>
+          <button class="linkbtn" type="button">展开全文</button>
+          <div class="comment-more">读到第五章渔市那一整天冷清，我居然有点难受。作者没有用惩罚机制，只让摊位少了一半、招呼声短了一句，那种落差比任何数值都真实。这种处理让「随意侵犯npc无法反抗的世界」这个设定不只是猎奇，而是真的引出了思考。</div>
+        </article>
+        <article class="comment">
+          <header><span class="who">钟表巷的邻居</span><span>2026年11月28日</span></header>
+          <p>沈伯那句「时间不是被推动的，是被等出来的」我抄在了手账上。第三章的开放式结局让我纠结了一整个晚上。</p>
+          <button class="linkbtn" type="button">展开全文</button>
+          <div class="comment-more">后来我在第五章看到伏笔回收的时候拍了下桌子。开放世界小说最怕设定铺太多收不回来，这部反而收得很轻，只用一句台词就把两章连上了。角色档案也做得细，修表匠的手艺描写看得出来查过资料。</div>
+        </article>
+        <article class="comment">
+          <header><span class="who">北境末班车</span><span>2026年11月24日</span></header>
+          <p>第四章雨夜站台那段写得真稳。小陈每天望向通道尽头的仪式，读到最后才明白是给谁留的位置。</p>
+          <button class="linkbtn" type="button">展开全文</button>
+          <div class="comment-more">这一章适合单独看，也适合放在整部书的中段。前面三章把人物立住了，第四章的情绪才有落点。我尤其喜欢作者不急着解释，只用灯光和广播的杂音推进，氛围很干净。</div>
+        </article>
+        <article class="comment">
+          <header><span class="who">旧书店常客</span><span>2026年11月19日</span></header>
+          <p>阿棠的抽屉是我这半年读过最有意思的道具。它什么都没藏，只是把顺序调了一下，就讲清楚了一个人的执拗。</p>
+          <button class="linkbtn" type="button">展开全文</button>
+          <div class="comment-more">三条对话路径都试过了，每条都会让抽屉里少一件东西，最后剩下那本没有书名的册子。很喜欢这种不逼你选的写法。希望后续能出旅店老板和码头搬运工的档案，这两个角色虽然在正文里戏份不多，但存在感很强。</div>
+        </article>
+      </div>
+      <div class="cta-row">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <a class="btn btn-ghost" href="#subscribe" style="color:var(--brand);border-color:var(--brand-soft)">订阅后续连载</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于这部互动幻想小说的读前须知</h2>
+        <p>以下问题整理自读者咨询，涵盖阅读顺序、更新节奏与设定理解。点击问题即可展开回答。</p>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这部小说需要按顺序阅读吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">每一章都以独立事件收尾，可以跳读；但角色之间的记忆链跨章存在，按顺序读能更好理解第五章集市冷清的情绪重量。建议至少先读第一章与第四章，其余可按兴趣选择。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「随意侵犯npc无法反抗的世界小说」听上去很激烈，实际读起来是什么调性？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">本作的基调偏向沉静、克制的都市幻想。世界赋予玩家角色编辑权限，故事真正讨论的是这份权限应当如何使用、何时收手。文字以场景与对话为主，节奏舒缓，重点放在人物关系与选择的余韵上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">连载更新时间是怎样的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">当前为每周三、周六各更新一节，遇节日会提前公告。截至2026年12月3日，正文已更新至第六章，第七至第九章的初稿正在校对阶段。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">角色档案里的NPC都是正文出现过的吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">档案库收录的六位核心NPC均在正文中登场，并各自拥有一条可追踪的支线。部分角色在第三章之后才会出现完整的记忆链，档案页标注了可交互的区域线索，方便读者自行探索。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与读者讨论或提交角色设定？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以通过下方订阅表单留下邮箱，订阅后会收到读者共创活动的通知。每卷结束后会开放一次角色设定征集，入选的设定将在作者致谢中署名。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <p class="eyebrow" style="color:var(--accent-soft)">订阅连载</p>
+        <h2>第一时间收到更新与角色档案通知</h2>
+        <p>填入邮箱即可订阅。我们只发送与《随意侵犯npc无法反抗的世界小说》相关的内容：章节更新提醒、角色档案新增、读者共创活动。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>随意侵犯npc无法反抗的世界小说</h4>
+        <p>墨隙书房出品的互动幻想小说专题，专注开放世界叙事与可交互角色档案，为读者提供沉浸式的长篇阅读体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#npc">角色档案</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#voices">读者共鸣</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读须知</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅与通知</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 墨隙书房 · 随意侵犯npc无法反抗的世界小说 专题</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 阅读进度条 */
+  var progress = document.getElementById('progress');
+  function updateProgress(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive:true});
+  updateProgress();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* NPC 筛选 + 搜索 */
+  var searchInput = document.getElementById('npcSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.npc-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentArea = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var area = card.getAttribute('data-area');
+      var keys = (card.getAttribute('data-keys') + ' ' + card.textContent).toLowerCase();
+      var areaOk = (currentArea === '全部') || (area === currentArea);
+      var qOk = q === '' || keys.indexOf(q) !== -1;
+      var visible = areaOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    var msg = '当前显示 ' + shown + ' / ' + cards.length + ' 位角色';
+    if(currentArea !== '全部') msg += ' · 区域：' + currentArea;
+    if(q !== '') msg += ' · 关键词：' + searchInput.value.trim();
+    searchHint.textContent = msg;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentArea = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    toast('已完成筛选：' + searchInput.value.trim());
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* NPC 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = liked ? '已共鸣 ' + (base + 1) : '共鸣 ' + base;
+      if(liked) toast('已为这位NPC留下共鸣');
+    });
+  });
+
+  /* 章节点赞 */
+  document.querySelectorAll('.like-mini').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已点赞 ' + (base + 1) : '点赞 ' + base;
+    });
+  });
+
+  /* 章节收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏本章' : '收藏本章';
+      toast(on ? '章节已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.linkbtn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.comment');
+      var open = box.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可以分享给同好');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); toast('链接已复制，可以分享给同好'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 reader@example.com';
+      subMsg.style.color = '#ffb0a3';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功：' + v + ' 将收到章节更新与角色档案提醒。';
+    subMsg.style.color = '#e7b077';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注连载');
+  });
+})();
+</script>
+</body>
+</html>
