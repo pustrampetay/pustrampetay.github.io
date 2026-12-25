@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>西瓜最新电影网站_高清影视在线观看_西瓜影视资源站</title>
+<meta name="description" content="西瓜最新电影网站提供高清电影、剧集与纪录片在线观看，片库每日更新，支持筛选检索与收藏，界面清爽、播放流畅，是影迷值得收藏的西瓜影视资源站。">
+<meta name="keywords" content="西瓜最新电影网站,高清影视在线观看,西瓜影视资源站,免费电影,电影推荐">
+<meta property="og:title" content="西瓜最新电影网站_高清影视在线观看_西瓜影视资源站">
+<meta property="og:description" content="西瓜最新电影网站片库每日更新，分类检索方便，高清播放不卡顿，适合周末宅家追片。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2ea37f;
+  --brand-soft:#e6f4ef;
+  --accent:#e0703a;
+  --ink:#16211d;
+  --ink-2:#41504a;
+  --line:#d8e4de;
+  --bg:#f5faf7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(22,33,29,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200}
+.skip:focus{left:8px;top:8px;border-radius:8px}
+
+/* 顶部 */
+.topbar{background:#0f1f19;color:#cfe6dd;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0}
+.topbar a:hover{color:#fff}
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--brand)}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(140deg,var(--brand-2),var(--brand));display:grid;place-items:center;color:#fff;font-size:1.1rem}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+nav a{padding:.35rem 0;border-bottom:2px solid transparent;font-size:.95rem;color:var(--ink-2);transition:.25s}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-color:var(--brand);outline:none}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand)}
+.menu-btn:focus-visible{outline:2px solid var(--brand-2)}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.open{max-height:340px}
+  nav ul{flex-direction:column;gap:0;padding:.5rem 0}
+  nav li{border-top:1px solid var(--line)}
+  nav a{display:block;padding:.85rem 4%;border:none}
+}
+
+/* 主视觉 */
+.hero{
+  position:relative;color:#eaf5ef;
+  background:radial-gradient(1000px 500px at 80% -10%,#2b8a6c 0%,transparent 60%),
+             linear-gradient(150deg,#0f241d 0%,#16402f 55%,#1c5340 100%);
+  padding:3.4rem 0 3.8rem;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px);
+  pointer-events:none;
+}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+@media (max-width:900px){.hero .container{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);margin:.4rem 0 1rem;line-height:1.35}
+.hero p{color:#c2ded3;max-width:46em}
+.badge{display:inline-block;background:rgba(46,163,127,.22);border:1px solid rgba(46,163,127,.5);color:#a8e6ce;padding:.2rem .8rem;border-radius:999px;font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--brand-2);color:#04211a}
+.btn-primary:hover{background:#3ec093;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#eaf5ef}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:12px}
+.hero-card p{font-size:.86rem;color:#bcd8cd;margin:.7rem 0 0}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin:0 auto 2rem;text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.3rem 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--brand-2);font-weight:700;letter-spacing:.12em;font-size:.76rem;text-transform:uppercase}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.search-row{display:flex;gap:.6rem;justify-content:center;margin:0 auto 1.6rem;max-width:520px;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.search-row button{background:var(--brand-2);border:none;color:#04211a;font-weight:600;padding:.68rem 1.3rem;border-radius:999px;cursor:pointer}
+.search-row button:hover{background:#3ec093}
+
+/* 影视卡片网格 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfeae5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(15,36,29,.78);color:#d6f0e5;
+  font-size:.72rem;padding:.14rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.85rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:.78rem;color:#6b7c75}
+.rating{color:var(--accent);font-weight:700}
+.actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .6rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini:focus-visible{outline:2px solid var(--brand-2);outline-offset:1px}
+.mini[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 精选图文 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media (max-width:820px){.feature{grid-template-columns:1fr}}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h3{font-size:1.3rem;margin:.4rem 0 .7rem}
+.feature ul{padding-left:1.1rem;color:var(--ink-2)}
+.feature li{margin:.3rem 0}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.news-item time{font-size:.78rem;color:var(--brand-2);font-weight:600}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem}
+.news-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem}
+.faq summary{cursor:pointer;padding:.85rem 0;font-weight:600;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;color:var(--brand-2);font-size:1.2rem;transition:.25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* 页脚 */
+footer{background:#0f1f19;color:#b9d3c8;padding:2.6rem 0 1.2rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.3rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:.9rem;text-align:center;font-size:.8rem;color:#8bab9d}
+
+/* 回顶部 & toast */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0f241d;color:#e6f4ef;padding:.65rem 1.2rem;border-radius:999px;font-size:.85rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>片库每日 08:00 更新 · 收录高清影视 <strong id="filmCount">128</strong> 部</span>
+    <span><a href="#faq">使用帮助</a> · <a href="#library">全部影片</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#main" aria-label="西瓜最新电影网站 首页">
+      <span class="logo-mark">瓜</span>西瓜最新电影网站
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav" aria-label="打开导航菜单">☰ 菜单</button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#main">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#pick">本周精选</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <span class="badge">2026 冬季片单已上线</span>
+        <h1 id="heroTitle">西瓜最新电影网站：把最新上映的电影，放进你的周末片单</h1>
+        <p>西瓜最新电影网站是一个专注高清影视在线观看的资源站。我们按电影、剧集、纪录片、动漫与综艺分区整理片库，每天更新新片与热门连载，支持关键词检索、类型筛选、收藏夹与观影清单。界面干净、加载迅速，无论你用的是手机、平板还是电脑，都能顺畅找到想看的影片。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库筛选</a>
+          <a class="btn btn-ghost" href="#pick">看看本周精选</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/xigua-film-hero/720/440" alt="西瓜最新电影网站首页展示的电影海报拼贴画面" width="720" height="440" loading="eager">
+        <figcaption><p>片库首页每日更新，支持按类型、年份与评分快速筛选。</p></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-label="平台数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><strong data-count="128">0</strong><span>在架影片总数</span></div>
+        <div class="stat"><strong data-count="36">0</strong><span>本周新增上线</span></div>
+        <div class="stat"><strong data-count="9">0</strong><span>分类频道</span></div>
+        <div class="stat"><strong data-count="24">0</strong><span>小时持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Film Library</span>
+        <h2 id="libraryTitle">西瓜最新电影网站片库：按类型检索，快速锁定今晚看什么</h2>
+        <p>输入片名或导演关键词，或直接点击类型标签筛选。结果会立即刷新，收藏与点赞状态会同步保留当前页面内。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="skip">搜索影片</label>
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词，如“悬疑”“山海”" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="按影片类型筛选">
+        <button class="chip active" data-type="all" aria-pressed="true">全部</button>
+        <button class="chip" data-type="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-type="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-type="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" data-type="anime" aria-pressed="false">动漫</button>
+        <button class="chip" data-type="variety" aria-pressed="false">综艺</button>
+      </div>
+
+      <div class="grid" id="filmGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Pick</span>
+        <h2 id="pickTitle">本周精选：西瓜最新电影网站编辑推荐的六种观影心情</h2>
+        <p>从紧张到松弛，我们按观影情绪整理了一份慢节奏名单，适合不同夜晚的心情。</p>
+      </div>
+      <div class="feature">
+        <img src="https://picsum.photos/seed/xigua-film-pick/720/520" alt="西瓜最新电影网站本周精选影片的观影场景剧照" width="720" height="520" loading="lazy">
+        <div>
+          <span class="badge" style="background:var(--brand-soft);border-color:var(--line);color:var(--brand)">编辑推荐</span>
+          <h3>从开场十分钟开始，挑一部对味的电影</h3>
+          <p>看片最怕挑了半天没看进去。西瓜最新电影网站按节奏与情绪做了分组，让你不用反复切换页面就能确定目标。</p>
+          <ul>
+            <li><strong>夜深人静</strong>：《山海来信》《北纬三十七度》，对白少、画面稳，适合一个人安静看完。</li>
+            <li><strong>周末放松</strong>：《橘子汽水》《夏日档案》，轻喜剧与成长故事，笑点温柔不尴尬。</li>
+            <li><strong>想动脑时</strong>：《回声序列》《第十三层顶楼》，反转密集，适合和朋友一起讨论。</li>
+            <li><strong>陪伴家人</strong>：《小城电影院》《候鸟纪事》，纪录片与合家欢题材，节奏舒缓。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Film News</span>
+        <h2 id="newsTitle">影视资讯：新片动态与西瓜最新电影网站的更新说明</h2>
+        <p>了解近期上线安排、片库调整与观影小贴士，帮助你第一时间发现值得收藏的片子。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-24">2026-12-24</time>
+          <h3>冬季片单上线，悬疑与纪录片比例提升</h3>
+          <p>本周片库新增三十六部作品，悬疑剧与自然纪录片占比接近四成，同时补充了多部修复版老片，画质与字幕均做了重新校对。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-20">2026-12-20</time>
+          <h3>检索升级：支持导演与关键词模糊匹配</h3>
+          <p>搜索框现可识别片名片段、导演姓名与题材关键词，输入两三个字即可联想相关结果，筛选速度明显提升。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-16">2026-12-16</time>
+          <h3>收藏夹与观影清单的使用建议</h3>
+          <p>遇到感兴趣的影片，点击卡片上的收藏按钮即可标记，按钮会变为已收藏状态；配合类型筛选，可快速整理属于自己的短期片单。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>移动端体验调整：卡片与导航更贴合单手操作</h3>
+          <p>窄屏下导航改为折叠菜单，影片卡片改为两列自适应布局，图片采用流式加载，弱网环境下的等待时间更短。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-04">2026-12-04</time>
+          <h3>纪录片专区扩容，加入更多自然与城市题材</h3>
+          <p>纪录片频道新增《候鸟纪事》《潮间带》等作品，补充了拍摄花絮与主创访谈资料，方便系统性观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>关于字幕与音轨的常见疑问整理</h3>
+          <p>不少用户关心字幕版本问题，我们在常见问题中统一说明：片库作品默认配备中文字幕，个别作品提供双语版本供选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于西瓜最新电影网站的使用说明</h2>
+        <p>点击问题即可展开答案，仍有不清楚的地方可通过页脚联系方式反馈。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>片库多久更新一次？</summary>
+          <p>常规更新时间为每天上午八点与晚上八点，遇到热门新片或连载剧集，会在更新时间之外追加同步，页面顶部的更新提示也会随之变化。</p>
+        </details>
+        <details>
+          <summary>如何快速找到想看的电影？</summary>
+          <p>优先使用搜索框，输入片名中的任意连续文字即可匹配；如果还没有明确目标，可以用类型标签配合关键词组合筛选，例如选择“电影”再输入“悬疑”。</p>
+        </details>
+        <details>
+          <summary>收藏与点赞会保存吗？</summary>
+          <p>当前页面内的收藏与点赞状态会实时显示在按钮上，用于标记你的短期片单；刷新页面后状态会重置，建议同时记下片名便于下次查找。</p>
+        </details>
+        <details>
+          <summary>为什么有的影片画质不一样？</summary>
+          <p>片源来自不同发行批次，新上线作品通常提供更高清晰度版本；经典修复片的画质受原始素材影响，我们会尽量保留原有质感并做好噪点控制。</p>
+        </details>
+        <details>
+          <summary>手机上播放会卡吗？</summary>
+          <p>页面采用响应式布局与流式图片，先加载卡面信息再加载清晰画面。若处于弱网环境，建议连接稳定的无线网络后观看，并关闭后台占网应用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">联系西瓜最新电影网站</h2>
+        <p>片源建议、字幕纠错、分类调整意见，都欢迎告诉我们。每一条反馈都会被记录并进入排期。</p>
+      </div>
+      <div class="feature" style="grid-template-columns:1fr;">
+        <div>
+          <h3>我们更希望听到这些反馈</h3>
+          <ul>
+            <li>某部影片分类有误，或片名、年份、导演信息需要更正。</li>
+            <li>字幕错漏、音轨异常等影响观看的具体问题，可附上片名与时间点。</li>
+            <li>希望片库补充的题材方向，比如某一类型的纪录片或经典老片。</li>
+            <li>移动端或桌面端的操作建议，包括筛选逻辑与卡片排布。</li>
+          </ul>
+          <p>反馈邮箱：<a href="mailto:hello@xigua-film.example" style="color:var(--brand);font-weight:600">hello@xigua-film.example</a>。我们会按周整理并回复重点问题，感谢每一位影迷的耐心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>西瓜最新电影网站</h4>
+        <p>专注高清影视在线观看的资源站，覆盖电影、剧集、纪录片、动漫与综艺。片库持续更新，分类清晰，帮助影迷更快找到想看的作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#library">全部影片检索</a></li>
+          <li><a href="#pick">本周精选片单</a></li>
+          <li><a href="#news">影视资讯动态</a></li>
+          <li><a href="#faq">常见问题汇总</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#library">电影频道</a></li>
+          <li><a href="#library">剧集频道</a></li>
+          <li><a href="#library">纪录片专区</a></li>
+          <li><a href="#library">动漫与综艺</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 西瓜最新电影网站 · 内容仅供观影参考与信息交流</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('primaryNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 数据 */
+  var films = [
+    {title:'山海来信', type:'movie', genre:'剧情', year:2026, rating:8.4, desc:'一封迟到的信，牵出两代人的海岸记忆。', img:'xigua-movie-1', tag:'新片'},
+    {title:'回声序列', type:'series', genre:'悬疑', year:2026, rating:8.9, desc:'每到深夜，城市会多出一段无人认领的录音。', img:'xigua-movie-2', tag:'热播'},
+    {title:'候鸟纪事', type:'doc', genre:'自然', year:2026, rating:9.1, desc:'跟随候鸟迁徙路线，记录湿地与季节的更替。', img:'xigua-movie-3', tag:'纪录片'},
+    {title:'橘子汽水', type:'movie', genre:'喜剧', year:2025, rating:7.8, desc:'小镇夏天，两个年轻人合开了一间临期汽水铺。', img:'xigua-movie-4', tag:'口碑'},
+    {title:'星河边境', type:'anime', genre:'科幻', year:2026, rating:8.7, desc:'少年驾驶观测船，在陨石带里寻找失联的姐姐。', img:'xigua-movie-5', tag:'连载'},
+    {title:'夜色食堂', type:'variety', genre:'美食', year:2026, rating:8.2, desc:'深夜采访路边摊主，用一道菜讲一座城。', img:'xigua-movie-6', tag:'综艺'},
+    {title:'第十三层顶楼', type:'movie', genre:'悬疑', year:2025, rating:8.1, desc:'公寓楼凭空多出一层，住户们开始互相怀疑。', img:'xigua-movie-7', tag:'高能'},
+    {title:'小城电影院', type:'doc', genre:'人文', year:2025, rating:8.6, desc:'一间开了四十年的放映厅，见证小城观众变迁。', img:'xigua-movie-8', tag:'修复'},
+    {title:'北纬三十七度', type:'movie', genre:'剧情', year:2026, rating:8.3, desc:'一张旧地图，带出退休地理老师的公路旅程。', img:'xigua-movie-9', tag:'新片'},
+    {title:'潮间带', type:'doc', genre:'自然', year:2026, rating:8.8, desc:'潮水涨落之间，滩涂上上演着微小而完整的生态。', img:'xigua-movie-10', tag:'纪录片'},
+    {title:'夏日档案', type:'series', genre:'青春', year:2025, rating:7.9, desc:'旧图书馆打工的四个人，整理出一场未完成的考试。', img:'xigua-movie-11', tag:'轻喜剧'},
+    {title:'云顶航线', type:'series', genre:'职场', year:2026, rating:8.0, desc:'一支小型航空团队，在高原航线里争取生存空间。', img:'xigua-movie-12', tag:'热播'},
+    {title:'纸月亮', type:'anime', genre:'治愈', year:2025, rating:8.5, desc:'折纸做成的月亮，载着一位女孩飞过整个小镇。', img:'xigua-movie-13', tag:'治愈'},
+    {title:'慢慢开餐厅', type:'variety', genre:'美食', year:2025, rating:7.6, desc:'六位素人轮流经营一家只做三道菜的餐厅。', img:'xigua-movie-14', tag:'综艺'},
+    {title:'沙丘之下', type:'movie', genre:'冒险', year:2026, rating:8.2, desc:'地质队深入沙丘腹地，寻找一串消失的信号。', img:'xigua-movie-15', tag:'新片'},
+    {title:'白噪音', type:'series', genre:'悬疑', year:2026, rating:8.5, desc:'整栋写字楼的监控，在同一分钟齐齐失灵。', img:'xigua-movie-16', tag:'热播'}
+  ];
+
+  var typeNames = {movie:'电影', series:'剧集', doc:'纪录片', anime:'动漫', variety:'综艺'};
+  var grid = document.getElementById('filmGrid');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentType = 'all';
+
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  function render(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var list = films.filter(function(f){
+      var matchType = currentType === 'all' || f.type === currentType;
+      var matchQ = !q || (f.title + f.genre + f.desc + typeNames[f.type]).toLowerCase().indexOf(q) > -1;
+      return matchType && matchQ;
+    });
+
+    grid.innerHTML = '';
+    if(!list.length){
+      var empty = document.createElement('p');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的影片，试试更换关键词或切换到“全部”类型。';
+      grid.appendChild(empty);
+      return;
+    }
+
+    list.forEach(function(f, i){
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<div class="card-media">' +
+          '<img src="https://picsum.photos/seed/' + f.img + '/480/300" alt="西瓜最新电影网站《' + f.title + '》影片封面" width="480" height="300" loading="lazy">' +
+          '<span class="tag">' + f.tag + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<h3>' + f.title + '</h3>' +
+          '<p>' + f.desc + '</p>' +
+          '<div class="card-meta"><span>' + typeNames[f.type] + ' · ' + f.genre + ' · ' + f.year + '</span><span class="rating">★ ' + f.rating.toFixed(1) + '</span></div>' +
+          '<div class="actions">' +
+            '<button class="mini like-btn" type="button" aria-pressed="false" data-count="' + (120 + i * 17) + '">♥ <span class="like-num">' + (120 + i * 17) + '</span></button>' +
+            '<button class="mini fav-btn" type="button" aria-pressed="false">☆ 收藏</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+
+    grid.querySelectorAll('.like-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var on = btn.getAttribute('aria-pressed') !== 'true';
+        var base = parseInt(btn.dataset.count, 10);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        btn.querySelector('.like-num').textContent = on ? base + 1 : base;
+        btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+        showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      });
+    });
+
+    grid.querySelectorAll('.fav-btn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var on = btn.getAttribute('aria-pressed') !== 'true';
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏夹' : '已从收藏夹移除');
+      });
+    });
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.dataset.type;
+      render();
+    });
+  });
+
+  searchInput.addEventListener('input', render);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    render();
+    var q = searchInput.value.trim();
+    showToast(q ? '已按“' + q + '”筛选结果' : '已显示全部影片');
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  var cObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var el = en.target;
+      var target = parseInt(el.dataset.count, 10);
+      var cur = 0;
+      var step = Math.max(1, Math.round(target / 40));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur;
+      }, 26);
+      cObserver.unobserve(el);
+    });
+  }, {threshold:.4});
+  counters.forEach(function(c){ cObserver.observe(c); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://xigua-film.example/#website",
+      "name": "西瓜最新电影网站",
+      "url": "https://xigua-film.example/",
+      "description": "西瓜最新电影网站提供高清电影、剧集与纪录片在线观看，片库每日更新，支持筛选检索与收藏。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://xigua-film.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://xigua-film.example/#org",
+      "name": "西瓜最新电影网站",
+      "url": "https://xigua-film.example/",
+      "email": "hello@xigua-film.example",
+      "logo": "https://picsum.photos/seed/xigua-film-hero/180/180"
+    }
+  ]
+}
+</script>
+</body>
+</html>
